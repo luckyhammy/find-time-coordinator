@@ -1,0 +1,59 @@
+[
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440000",
+    "photoUri": "file:///path/to/photo.jpg",
+    "location": {
+      "latitude": 37.7749,
+      "longitude": -122.4194,
+      "accuracy": 10,
+      "timestamp": 1700000000000
+    },
+    "locationOptOut": false,
+    "voiceNote": {
+      "uri": null,
+      "duration": null,
+      "transcript": "Electrical rough-in in room 101 is 50% complete. Switchgear inspection next week. Materials on site: conduit, wire."
+    },
+    "project": "Downtown Tower",
+    "area": "101",
+    "trade": "Electrical",
+    "status": "In Progress",
+    "progressSummary": "Electrical rough-in in room 101 is 50% complete.",
+    "risks": [],
+    "nextSteps": ["Switchgear inspection next week"],
+    "materialsOnSite": ["conduit", "wire"],
+    "percentComplete": 50,
+    "tags": ["switchgear", "rough-in", "inspection"],
+    "confidence": 0.8,
+    "createdAt": 1700000000000,
+    "updatedAt": 1700000000000,
+    "uploadStatus": "uploaded",
+    "uploadedAt": 1700000100000
+  },
+  {
+    "id": "660e8400-e29b-41d4-a716-446655440001",
+    "photoUri": "file:///path/to/photo2.jpg",
+    "location": null,
+    "locationOptOut": true,
+    "voiceNote": {
+      "uri": null,
+      "duration": null,
+      "transcript": "GC framing in progress. Blocked on permit. Materials: lumber, nails."
+    },
+    "project": "West Building",
+    "area": "Floor 2",
+    "trade": "GC",
+    "status": "Blocked",
+    "progressSummary": "GC framing in progress. Blocked on permit.",
+    "risks": ["Waiting on permit"],
+    "nextSteps": ["Resume framing after permit"],
+    "materialsOnSite": ["lumber", "nails"],
+    "percentComplete": 25,
+    "tags": ["framing", "permit"],
+    "confidence": 0.7,
+    "createdAt": 1700001000000,
+    "updatedAt": 1700001000000,
+    "uploadStatus": "pending",
+    "uploadedAt": null
+  }
+]
